@@ -17,7 +17,7 @@ jobs:
       contents: write
 
     steps:
-      - uses: containerbase/internal-tools/setup@25008be43be8b812555f436e7de14642b8ad7a8b # v5.5.2
+      - uses: containerbase/internal-tools/setup@c47e5389b1ae2106c4b5f6c6414f74f58a05f20f # v5.5.3
         with:
           pnpm-cache: |
             node_modules
