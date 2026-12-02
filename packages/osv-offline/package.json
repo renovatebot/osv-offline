@@ -24,7 +24,7 @@
     "@types/fs-extra": "11.0.4",
     "@types/luxon": "3.7.6",
     "@types/ms": "2.1.0",
-    "@types/node": "24.19.3",
+    "@types/node": "24.19.4",
     "@types/yauzl": "3.4.0",
     "adm-zip": "0.6.1",
     "vitest": "5.1.1"
