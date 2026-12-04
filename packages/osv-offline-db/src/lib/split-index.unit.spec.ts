@@ -47,6 +47,12 @@ describe('packages/osv-offline-db/src/lib/split-index.unit', () => {
       expect(parseSplitIndex(JSON.stringify(withoutBaseUrl))).toEqual(withoutBaseUrl);
     });
 
+    it('leaves out unknown ecosystems', () => {
+      const withUnknown = { ...index, ecosystems: { ...index.ecosystems, foo: { database: 1 } } };
+
+      expect(parseSplitIndex(JSON.stringify(withUnknown))).toEqual(index);
+    });
+
     it.each`
       reason                       | content
       ${'invalid JSON'}            | ${'not json'}
@@ -55,7 +61,6 @@ describe('packages/osv-offline-db/src/lib/split-index.unit', () => {
       ${'no generation time'}      | ${JSON.stringify({ ...index, generated: 1 })}
       ${'invalid base URL'}        | ${JSON.stringify({ ...index, baseUrl: 1 })}
       ${'no ecosystems'}           | ${JSON.stringify({ ...index, ecosystems: null })}
-      ${'an unknown ecosystem'}    | ${JSON.stringify({ ...index, ecosystems: { foo: index.ecosystems.npm } })}
       ${'a missing index file'}    | ${JSON.stringify({ ...index, ecosystems: { npm: { database: index.ecosystems.npm?.database } } })}
       ${'a file name with a path'} | ${JSON.stringify({ ...index, ecosystems: { npm: { ...index.ecosystems.npm, database: { ...index.ecosystems.npm?.database, file: '../npm.nedb.zst' } } } })}
       ${'an invalid checksum'}     | ${JSON.stringify({ ...index, ecosystems: { npm: { ...index.ecosystems.npm, index: { ...index.ecosystems.npm?.index, sha256: 'abc' } } } })}

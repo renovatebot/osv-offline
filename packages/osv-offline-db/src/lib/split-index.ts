@@ -65,6 +65,8 @@ function isSplitFile(value: unknown): value is SplitFile {
 /**
  * Parses an `index.json` of the split format.
  *
+ * Ecosystems this version doesn't know are left out.
+ *
  * @returns the index, or `null` when it isn't valid or has another schema version
  */
 export function parseSplitIndex(content: string): SplitIndex | null {
@@ -83,11 +85,11 @@ export function parseSplitIndex(content: string): SplitIndex | null {
   ) {
     return null;
   }
-  const valid = Object.entries(index.ecosystems).every(
-    ([ecosystem, files]) =>
-      (ecosystems as readonly string[]).includes(ecosystem) &&
-      isSplitFile(files?.database) &&
-      isSplitFile(files.index),
+  const known = Object.entries(index.ecosystems).filter(([ecosystem]) =>
+    (ecosystems as readonly string[]).includes(ecosystem),
   );
-  return valid ? (index as SplitIndex) : null;
+  const valid = known.every(
+    ([, files]) => isSplitFile(files?.database) && isSplitFile(files.index),
+  );
+  return valid ? ({ ...index, ecosystems: Object.fromEntries(known) } as SplitIndex) : null;
 }
