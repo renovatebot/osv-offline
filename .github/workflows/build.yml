@@ -29,7 +29,7 @@ jobs:
       MISE_EXEC_AUTO_INSTALL: 'false'
 
     steps:
-      - uses: containerbase/internal-tools/setup@v5.5.6
+      - uses: containerbase/internal-tools/setup@v5.5.7
         with:
           save-cache: true
           pnpm-cache: |
@@ -73,7 +73,7 @@ jobs:
       NODE_OPTIONS: --trace-warnings
 
     steps:
-      - uses: containerbase/internal-tools/setup@v5.5.6
+      - uses: containerbase/internal-tools/setup@v5.5.7
         with:
           save-cache: true
           node-version: ${{ matrix.node-version }}
@@ -124,7 +124,7 @@ jobs:
           filter: blob:none # we don't need all blobs, only the full tree
           show-progress: false
 
-      - uses: containerbase/internal-tools/setup@v5.5.6
+      - uses: containerbase/internal-tools/setup@v5.5.7
         with:
           checkout: false
           pnpm-cache: |
