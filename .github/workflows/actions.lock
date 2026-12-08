@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
         - 'containerbase/internal-tools@v5.5.5'
-        - 'jdx/mise-action@v5.5.0'
+        - 'jdx/mise-action@v5.6.0'
     '.github/workflows/devcontainer.yml':
         - 'actions/checkout@v7.0.1'
         - 'devcontainers/ci@v0.3.1900000450'
@@ -80,9 +80,9 @@ dependencies:
         commit: 'sha1-513af61f4de4f75d37e4438f184ba4358f0fc1ca'
         owner_id: 102692984
         repo_id: 373839873
-    'jdx/mise-action@v5.5.0':
-        ref: 'v5.5.0'
-        commit: 'sha1-7e2b3c3d1450331892809a84e22e30e3f52c1e92'
+    'jdx/mise-action@v5.6.0':
+        ref: 'v5.6.0'
+        commit: 'sha1-138657d3802327733c2c415677eb495ff96a46ca'
         owner_id: 216188
         repo_id: 738284564
     'pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115':
