@@ -1,5 +1,5 @@
 {
-  "image": "ghcr.io/containerbase/devcontainer:15.1.36",
+  "image": "ghcr.io/containerbase/devcontainer:15.1.37",
   "postStartCommand": "pnpm install",
   "customizations": {
     "vscode": {
