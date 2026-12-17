@@ -31,7 +31,7 @@ jobs:
           OSV_OFFLINE_PAGES_DIR: ${{ runner.temp }}/pages
 
       # only after the files listed by the index are uploaded
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: ${{ runner.temp }}/pages
 
