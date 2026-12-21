@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
-        - 'containerbase/internal-tools@v5.6.8'
+        - 'containerbase/internal-tools@v5.6.9'
         - 'jdx/mise-action@v5.6.2'
     '.github/workflows/devcontainer.yml':
         - 'actions/checkout@v7.0.1'
@@ -14,7 +14,7 @@ workflows:
     '.github/workflows/update.yml':
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.1'
-        - 'containerbase/internal-tools@v5.6.8'
+        - 'containerbase/internal-tools@v5.6.9'
 dependencies:
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
         ref: 'v6.1.0'
@@ -65,9 +65,9 @@ dependencies:
         repo_id: 200299178
         uses:
             - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
-    'containerbase/internal-tools@v5.6.8':
-        ref: 'v5.6.8'
-        commit: 'sha1-95ce777ca829d5f9fd55eb91f6595ba3956416a8'
+    'containerbase/internal-tools@v5.6.9':
+        ref: 'v5.6.9'
+        commit: 'sha1-9ccf03b4039f815850241e07d1617c85a5e3a1c2'
         owner_id: 81097139
         repo_id: 248739227
         uses:
