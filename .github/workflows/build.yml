@@ -89,7 +89,7 @@ jobs:
 
       - name: Codecov test results
         if: github.event_name != 'merge_group' && !cancelled()
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           use_oidc: true
           report_type: test_results
@@ -97,7 +97,7 @@ jobs:
 
       - name: Codecov coverage results
         if: github.event_name != 'merge_group'
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           use_oidc: true
           flags: node${{ matrix.node-version }}-${{ runner.os }}
