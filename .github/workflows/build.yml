@@ -43,7 +43,7 @@ jobs:
       - run: pnpm oxfmt --check
 
       - name: Install the workflow linters
-        uses: jdx/mise-action@v5.7.0
+        uses: jdx/mise-action@v5.7.1
         with:
           install_args: jactionlint shellcheck zizmor
 
