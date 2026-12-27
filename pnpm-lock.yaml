@@ -105,7 +105,7 @@ importers:
     dependencies:
       '@containerbase/base':
         specifier: ^15.0.0
-        version: 15.1.62
+        version: 15.1.63
       debug:
         specifier: ^4.4.3
         version: 4.4.3(supports-color@7.2.0)
@@ -230,8 +230,8 @@ packages:
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
 
-  '@containerbase/base@15.1.62':
-    resolution: {integrity: sha512-FXfqosv54KTgYbcTGKK2iZmiTxzmpuVm2HWxUeno1yex8Fm0SYCD5Rd4KLP2qd1uAXyOvqAK3ySXhPXkXyQVyQ==}
+  '@containerbase/base@15.1.63':
+    resolution: {integrity: sha512-wOjylq4hIcrp5NWa2CN4ir7cDFG0br5tjryIoxXcL1C5phW2CYjdaanRxgwz3TXQ1iXMmEi18xz0oCferQKzpw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -2487,7 +2487,7 @@ snapshots:
   '@colors/colors@1.5.0':
     optional: true
 
-  '@containerbase/base@15.1.62':
+  '@containerbase/base@15.1.63':
     dependencies:
       semver: 7.8.6
 
